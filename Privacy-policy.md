@@ -1,4 +1,4 @@
-### # Privacy policy for 'AccuMon' app
+### Privacy policy for 'AccuMon' app
 This app doesn't collect, use or send your personal information.
 
 ### Polityka prywatnosci aplikacji 'AccuMon'
